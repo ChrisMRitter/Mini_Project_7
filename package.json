@@ -1,0 +1,25 @@
+{
+  "name": "backend-basics",
+  "version": "1.0.0",
+  "description": "## A RESTful CRUD API with Node.js and Express.js",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "joi": "^18.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FahmidaHamid/backend-basics.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/FahmidaHamid/backend-basics/issues"
+  },
+  "homepage": "https://github.com/FahmidaHamid/backend-basics#readme"
+}
